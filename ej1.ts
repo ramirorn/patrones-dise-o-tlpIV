@@ -18,12 +18,12 @@ class Inventario {
         return Inventario.instancia;
     }
 
-    agregarEquipo(nombre: string, tipo: string, estado: "disponible" | "en reparacion") {
+    public agregarEquipo(nombre: string, tipo: string, estado: "disponible" | "en reparacion") {
         const nuevoEquipo: Equipo = { nombre, tipo, estado };
         this.equipos.push(nuevoEquipo);
     }
 
-    listarEquipos() {
+    public listarEquipos() {
         return this.equipos;
     }
 }
