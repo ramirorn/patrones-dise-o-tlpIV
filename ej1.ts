@@ -7,11 +7,9 @@ interface Equipo {
 class Inventario {
     // static hace que el atributo instancia pertenezca a la clase general y no solo a una instancia
     private static instancia: Inventario;
-    private equipos: Equipo[];
+    private equipos: Equipo[] = [];
 
-    private constructor() {
-        this.equipos = [];
-    }
+    private constructor() { }
 
     public static obtenerInstancia(): Inventario {
         if (!this.instancia) {
